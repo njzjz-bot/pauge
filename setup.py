@@ -13,7 +13,7 @@ setup(
         "requests",
         "biopython",
         "pypdb",
-        "openbabel-wheel",
+        "openbabel>=3.2.0",
         "click",
         "tqdm",
         "joblib",
